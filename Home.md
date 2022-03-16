@@ -17,7 +17,7 @@ The aim is the user will be able to
 Lastly, various digital promotions should be allocated to each page.
 
 ### Overview of Team Members
-### 1. Stephane - Developer
+### 1. Stephāne - Developer
 ### 2. Shahd - Analyst
 ### 3. Shabana - Analyst
 ### 4. Sanad - Developer
