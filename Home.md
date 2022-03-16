@@ -15,7 +15,8 @@ The aim is the user will be able to
 * Insert/Data 
 
 Lastly, various digital promotions should be allocated to each page.
-Overview of Team Members
+
+### Overview of Team Members
 ### 1. Stephane - Developer
 ### 2. Shahd - Analyst
 ### 3. Shabana - Analyst
