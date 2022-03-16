@@ -1,6 +1,6 @@
 # Welcome to the MVC-Project wiki!
 
-## ****Overview of Project ****
+Overview of Project
 We are QuarticS Team, for this project we are creating a website/web application for The Information and Technology college. The website will display information
 * College 
 * Courses Available
