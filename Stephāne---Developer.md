@@ -6,4 +6,5 @@ Responsible for resolving Issues
 * I will includes OOP concepts
 The plan is to maintain error-free and concise code, with a consistently updated repository. This will be demonstrated through the repositories history.
 I will be collaborating with my developer counterpart (Sanad) frequently through regular meetings whether it be online or face-to-face.  
-4.Weekly Progress -****
+
+Weekly Progress -
